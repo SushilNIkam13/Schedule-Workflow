@@ -1,0 +1,13 @@
+name: Schedule jobs:
+
+on:
+  schedule:
+  - cron:"0 0 * * *"
+
+jobs:
+  run-script:
+  runs-on: ununtu-latest
+
+  steps:
+    - name: print Message
+      run: echo "schedule workflow executed"
